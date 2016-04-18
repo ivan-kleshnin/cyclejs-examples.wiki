@@ -20,7 +20,7 @@ let isActiveUrl = curry((baseUrl, currentUrl, url) => {
 
 let isActive = isActiveUrl("/")
 
-// Answers the question: "does being on page {1} implies being on page {2}?"
+// `isActive` answers the question: "does being on page {1} implies being on page {2}?"
 console.log(isActive("/complex/", "/complex/jac"))             // assert false
 console.log(isActive("/complex/jac", "/complex/"))             // assert true
 console.log(isActive("/complex/", "/complex2/"))               // assert false
